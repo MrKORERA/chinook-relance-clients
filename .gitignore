@@ -1,0 +1,16 @@
+# Base DuckDB : reconstruite par le pipeline
+*.duckdb
+*.duckdb.wal
+
+# Secrets et configuration locale (seul config.example.yml est publié)
+config.yml
+.Renviron
+
+# Fichiers générés
+*.log
+output/
+
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
