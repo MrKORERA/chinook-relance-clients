@@ -1,6 +1,6 @@
 # Chinook : relance automatisée des clients inactifs
 
-Projet de data engineering et en analyse, sur la base fictive
+Projet de data engineering et d'analyse, sur la base fictive
 [Chinook](https://github.com/lerocha/chinook-database) (une boutique de musique en ligne).
 
 **Objectif** : repérer les clients qui risquent de partir à partir de leurs
